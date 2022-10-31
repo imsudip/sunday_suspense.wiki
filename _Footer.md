@@ -1,1 +1,0 @@
-![made with flutter](https://raw.githubusercontent.com/imsudip/sunday_suspense/master/extras/bottom_bar.png)
